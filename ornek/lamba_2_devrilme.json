@@ -1,0 +1,43 @@
+{
+ "yogunluk": {
+  "Taban": 7.85,
+  "Direk": 2.7,
+  "Pim": 7.85,
+  "Segman": 7.85,
+  "Cıvata": 7.85,
+  "Somun": 7.85,
+  "Tespit vidası": 7.85,
+  "Ampul": 0.6,
+  "*": 1.24
+ },
+ "gram": {},
+ "itme_yuksekligi": 240.0,
+ "yuk_noktasi": [
+  280,
+  0,
+  302
+ ],
+ "hareket": {
+  "parcalar": [
+   "Kol",
+   "Başlık",
+   "Cıvata",
+   "Somun",
+   "Ampul"
+  ],
+  "merkez": [
+   50,
+   0,
+   0
+  ],
+  "eksen": [
+   0,
+   0,
+   1
+  ],
+  "bas": 0.0,
+  "son": 355.0,
+  "adim": 5.0
+ },
+ "egim": 6
+}
